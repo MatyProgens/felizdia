@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎉 Feliz Cumpleaños Nico 🎂</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(to bottom right, #ff99cc, #ffccff);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-align: center;
+        color: white;
+        overflow-x: hidden;
+    }
+
+    h1 {
+        font-size: 3em;
+        margin-top: 40px;
+    }
+
+    p {
+        font-size: 1.5em;
+    }
+
+    .mensaje-largo {
+        max-width: 800px;
+        margin: 20px auto;
+        font-size: 1.2em;
+        line-height: 1.6;
+        text-align: justify;
+        background: rgba(255, 255, 255, 0.1);
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    button {
+        background: #ff4081;
+        border: none;
+        padding: 15px 30px;
+        font-size: 1.2em;
+        color: white;
+        border-radius: 25px;
+        cursor: pointer;
+        margin-top: 20px;
+    }
+
+    button:hover {
+        background: #ff1a66;
+    }
+</style>
+</head>
+<body>
+
+<h1>🎉 ¡Feliz Cumpleaños Nico! 🎂</h1>
+<p>Hoy celebramos lo increíble que eres. ¡Te deseo un día lleno de sonrisas, amor y mucha alegría! 💖</p>
+
+<div class="mensaje-largo">
+    Feliz día Nico! No he tenido el agrado de conocerte en persona, pero desde que te sigo veo a una mujer soñadora, esforzada y aferrada a sus principios.<br><br>
+    Veo en ti una mujer valiente, decidida y esforzada. No solo te deseo que hayas tenido un gran día, sino que en este nuevo año esté lleno de nuevas oportunidades de crecimiento para ti.<br><br>
+    Que tus sueños y esas metas que tanto deseas cumplir puedan hacerse realidad, que el amor te encuentre y te abrace de una manera genuina.<br><br>
+    Detrás de la pantalla veo tu esfuerzo, pero solo tú sabes las cosas que enfrentas a diario. Hoy te recuerdo lo valiosa que eres y la gran mujer decidida que eres.<br><br>
+    Desde la distancia te deseo un feliz día y te mando un abrazo tierno. Que hoy sea el inicio de algo grande y poderoso en tu vida. Ten fe y verás cómo todo cambiará.<br><br>
+    Feliz día Nico,<br><br>
+    El Maty ❤️<br><br>
+</div>
+
+
+<button onclick="lanzarConfeti()">🎊 ¡Ver Magia! 🎊</button>
+
+<!-- Librería para confeti -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script>
+function lanzarConfeti() {
+    var end = Date.now() + 3 * 1000;
+
+    (function frame() {
+        // Dispara confeti desde el centro
+        confetti({
+            particleCount: 5,
+            angle: 60,
+            spread: 55,
+            origin: { x: 0 }
+        });
+        confetti({
+            particleCount: 5,
+            angle: 120,
+            spread: 55,
+            origin: { x: 1 }
+        });
+
+        if (Date.now() < end) {
+            requestAnimationFrame(frame);
+        }
+    }());
+}
+</script>
+
+</body>
+</html>
